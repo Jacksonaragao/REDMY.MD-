@@ -1,0 +1,2 @@
+# REDMY.MD-
+Estudante de CIENCIA DA COMPUTAÇÃO
